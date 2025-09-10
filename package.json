@@ -34,6 +34,7 @@
     "@prisma/client": "^6.15.0",
     "@radix-ui/react-slot": "^1.2.3",
     "@stripe/stripe-js": "^7.9.0",
+    "@tailwindcss/postcss": "^4.1.13",
     "@types/bcryptjs": "^2.4.6",
     "@types/jest": "^30.0.0",
     "@types/node": "^24.3.1",
